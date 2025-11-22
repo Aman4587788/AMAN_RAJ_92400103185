@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | College Management System</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <header class="top-bar">
+        <h1>🎓 College Management System</h1>
+        <div class="user-info">
+            <span>Welcome, Aman Raj</span>
+            <div class="user-avatar">AR</div>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar">
+            <nav>
+                <ul>
+                    <li class="active"><a href="#">Dashboard</a></li>
+                    <li><a href="student_profile.html">My Profile</a></li>
+                    <li><a href="#">Course Registration</a></li>
+                    <li><a href="#">View Grades</a></li>
+                    <li><a href="#">Attendance</a></li>
+                    <li><a href="#">Fee Payments</a></li>
+                    <li><a href="index.html" class="logout-link">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <h2>Dashboard Overview</h2>
+            
+            <div class="card-grid">
+                <div class="info-card">
+                    <h3>Current GPA</h3>
+                    <p>8.85</p>
+                </div>
+                <div class="info-card">
+                    <h3>Enrolled Courses</h3>
+                    <p>5</p>
+                </div>
+                <div class="info-card">
+                    <h3>Due Fees</h3>
+                    <p> ₹53000.00</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <section class="announcements">
+                <h3>📢 Important Announcements</h3>
+                <div class="announcement-item">
+                    <h4>Semester Exams Schedule Released!</h4>
+                    <p>Check the "View Grades" section for detailed timing.</p>
+                </div>
+                <div class="announcement-item">
+                    <h4>Course Drop Deadline: Nov 30th</h4>
+                    <p>Ensure all changes are submitted to the Registrar's office.</p>
+                </div>
+            </section>
+            
+            <hr>
+
+            <section class="current-courses">
+                <h3>📚 Current Courses</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Course Code</th>
+                            <th>Course Name</th>
+                            <th>Instructor</th>
+                            <th>Grade (Current)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>CS 301</td>
+                            <td>Web Development Basics</td>
+                            <td>Charmy Vora</td>
+                            <td>A-</td>
+                        </tr>
+                        <tr>
+                            <td>CS 302</td>
+                            <td>Advanced Java</td>
+                            <td>Kunal Sir</td>
+                            <td>B+</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

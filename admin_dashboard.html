@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | CMS Control Panel</title>
+    <link rel="stylesheet" href="styles.css"> 
+    <script defer src="script.js"></script> 
+</head>
+<body>
+
+    <header class="top-bar">
+        <button class="menu-toggle" id="menuToggle">☰</button> 
+        <h1>⚙️ CMS Admin Control Panel</h1> 
+        <div class="user-info">
+            <span>Welcome, System Admin</span>
+            <div class="user-avatar" style="background-color: #dc3545;">SA</div> </div>
+    </header>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <nav>
+                <ul>
+                    <li class="active"><a href="admin_dashboard.html">Admin Dashboard</a></li>
+                    <li><a href="#">Manage Students</a></li>
+                    <li><a href="#">Manage Faculty</a></li>
+                    <li><a href="#">Course Catalog</a></li>
+                    <li><a href="#">System Reports</a></li>
+                    <li><a href="#">Settings & Security</a></li>
+                    <li><a href="index.html" class="logout-link">Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <h2>System Overview & Quick Stats</h2>
+            
+            <div class="card-grid">
+                <div class="info-card" style="border-left: 5px solid #007bff;">
+                    <h3>Total Students</h3>
+                    <p>4,520</p>
+                </div>
+                <div class="info-card" style="border-left: 5px solid #ffc107;">
+                    <h3>Total Faculty</h3>
+                    <p>315</p>
+                </div>
+                <div class="info-card" style="border-left: 5px solid #dc3545;">
+                    <h3>Open Tickets</h3>
+                    <p>12</p>
+                </div>
+                <div class="info-card" style="border-left: 5px solid #4CAF50;">
+                    <h3>Active Courses</h3>
+                    <p>98</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <section class="approvals">
+                <h3>🔔 Pending Approvals (3)</h3>
+                <div class="announcement-item" style="background-color: #fff3cd; border-left: 5px solid #ffc107;">
+                    <h4>New Faculty Account: Dr. P. Sharma</h4>
+                    <button class="primary-button" style="margin-top: 10px;">Review & Approve</button>
+                </div>
+                <div class="announcement-item" style="background-color: #f8d7da; border-left: 5px solid #dc3545;">
+                    <h4>Course Change Request: CS 301</h4>
+                    <p>From: Charmy Vora To: Dr. A. Singh</p>
+                </div>
+            </section>
+            
+            <hr>
+
+            <section class="recent-activity">
+                <h3>📊 Recent System Activity</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>User ID</th>
+                            <th>User Role</th>
+                            <th>Action</th>
+                            <th>Timestamp</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2023CS0012</td>
+                            <td>Student</td>
+                            <td>View Grades</td>
+                            <td>12:05 PM</td>
+                        </tr>
+                        <tr>
+                            <td>F987</td>
+                            <td>Faculty</td>
+                            <td>Submitted Attendance (CS 302)</td>
+                            <td>11:45 AM</td>
+                        </tr>
+                         <tr>
+                            <td>2023CS0012</td>
+                            <td>Student</td>
+                            <td>Logged In</td>
+                            <td>11:30 AM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
